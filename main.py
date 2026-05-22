@@ -4,7 +4,7 @@ from backend import create_letters
 
 ASSETS = Path(__file__).parent
 
-st.set_page_config("Mail Merger")
+st.set_page_config("Message Merger")
 st.image(str(ASSETS / "Logo.png"), width="stretch")
 st.markdown("<h1 style='text-align:center'>Mail Merger</h1>", unsafe_allow_html=True)
 st.markdown(
